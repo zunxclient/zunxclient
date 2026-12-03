@@ -1,0 +1,16 @@
+{
+  "addons": [
+    {
+      "id": "extra-instances",
+      "name": "Extra Instances",
+      "desc": "Adds an Extra instance button to the Instances page: pick an open-source client (OneClient, AxolotlClient, PvP packs) and a Minecraft version, and Zunx creates the instance. Sol Client and Arctic Client open their own download pages.",
+      "cat": "Extra features",
+      "ver": "3.0.0",
+      "url": "https://github.com/zunxclient/extrainstance/releases/latest/download/extra-instances.zunx",
+      "sha256": "2463803af59bece55a2ccb9d8aa9218e3757eaf419eddba081bc8942c20f4344",
+      "icon": "files/extra-instances.svg",
+      "repo": "zunxclient/extrainstance",
+      "asset": "extra-instances.zunx"
+    }
+  ]
+}

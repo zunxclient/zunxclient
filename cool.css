@@ -1,0 +1,75 @@
+/* Zunx "cool" layer: visual extras only, shared by every page. Delete this file and cool.js (and their two tags) to undo it.
+   Works with both colour systems: the main site (--a, --b) and the add-on pages (--red, --hot). */
+:root{--c1:var(--a,var(--red,#ff4458));--c2:var(--b,var(--hot,#ff8a3d))}
+@view-transition{navigation:auto}
+
+/* ---------- background: pixel field, floating blocks, neon floor, cursor light (all behind the content) ---------- */
+#coolbg{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+#coolbg canvas{position:absolute;inset:0;width:100%;height:100%}
+.cool-light{position:absolute;left:0;top:0;width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--c1) 24%,transparent),transparent 65%);opacity:0;transition:opacity .5s;will-change:transform}
+.cool-light.on{opacity:1}
+.cool-floor{position:absolute;left:-50%;right:-50%;bottom:0;height:34vh;transform-origin:50% 100%;transform:perspective(340px) rotateX(62deg);-webkit-mask-image:linear-gradient(transparent,#000 75%);mask-image:linear-gradient(transparent,#000 75%);opacity:.32;overflow:hidden}
+.cool-floor::before{content:"";position:absolute;inset:-60px 0 0;background:linear-gradient(var(--c1) 1px,transparent 1px) 0 0/60px 60px,linear-gradient(90deg,var(--c2) 1px,transparent 1px) 0 0/60px 60px;animation:coolFloor 2.4s linear infinite}
+@keyframes coolFloor{to{transform:translateY(60px)}}
+
+.cool-cube{position:absolute;width:var(--s);height:var(--s);left:var(--x);top:var(--y);opacity:.55;translate:0 var(--shift,0px)}
+.cool-cube>i{position:absolute;inset:0;transform-style:preserve-3d;animation:coolSpin var(--t) linear infinite;animation-delay:var(--d)}
+.cool-cube b{position:absolute;inset:0;border:1.5px solid color-mix(in srgb,var(--c1) 75%,#fff);border-radius:4px;background:linear-gradient(135deg,color-mix(in srgb,var(--c1) 40%,transparent),color-mix(in srgb,var(--c2) 12%,transparent));box-shadow:0 0 18px color-mix(in srgb,var(--c1) 45%,transparent)}
+.cool-cube b:nth-child(1){transform:translateZ(calc(var(--s) / 2))}
+.cool-cube b:nth-child(2){transform:rotateY(180deg) translateZ(calc(var(--s) / 2))}
+.cool-cube b:nth-child(3){transform:rotateY(90deg) translateZ(calc(var(--s) / 2))}
+.cool-cube b:nth-child(4){transform:rotateY(-90deg) translateZ(calc(var(--s) / 2))}
+.cool-cube b:nth-child(5){transform:rotateX(90deg) translateZ(calc(var(--s) / 2))}
+.cool-cube b:nth-child(6){transform:rotateX(-90deg) translateZ(calc(var(--s) / 2))}
+@keyframes coolSpin{from{transform:rotateX(-22deg) rotateY(0) rotateZ(0)}50%{transform:rotateX(24deg) rotateY(180deg) rotateZ(12deg) translateY(-18px)}to{transform:rotateX(-22deg) rotateY(360deg) rotateZ(0)}}
+
+/* ---------- cards: 3D tilt + a light that runs around the edge ---------- */
+.cool-live{position:relative}
+.cool-live.cool-on{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-6px)!important;transition:transform .12s ease-out,border-color .25s,box-shadow .25s!important;box-shadow:0 24px 50px -22px color-mix(in srgb,var(--c1) 75%,transparent)!important;z-index:2}
+@property --coolang{syntax:"<angle>";inherits:false;initial-value:0deg}
+.cool-ring{position:absolute;inset:0;border-radius:inherit;padding:1.5px;pointer-events:none;opacity:0;transition:opacity .25s;background:conic-gradient(from var(--coolang),transparent 0 55%,var(--c1) 70%,var(--c2) 82%,#fff 86%,transparent 92%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.cool-on>.cool-ring{opacity:1;animation:coolRing 2.2s linear infinite}
+@keyframes coolRing{to{--coolang:360deg}}
+
+/* ---------- buttons: flowing colour, pulsing glow, pixel burst on click ---------- */
+.btn:not(.ghost):not(.sec){background-image:linear-gradient(110deg,var(--c1),var(--c2),var(--c1));background-size:220% 100%;animation:coolFlow 3.5s linear infinite}
+.big .btn.pri{background-image:none;animation:none}
+@keyframes coolFlow{to{background-position:-220% 0}}
+.hero .btn:not(.ghost):not(.sec):not(.sm),.download-hero .btn:not(.ghost),.cta .btn:not(.ghost):not(.sec){box-shadow:0 0 0 0 color-mix(in srgb,var(--c1) 60%,transparent),0 10px 30px -8px var(--c1);animation:coolFlow 3.5s linear infinite,coolPulse 2.4s ease-out infinite}
+@keyframes coolPulse{70%,100%{box-shadow:0 0 0 14px transparent,0 10px 30px -8px var(--c1)}}
+.cool-bit{position:fixed;z-index:200;width:7px;height:7px;margin:-3px 0 0 -3px;pointer-events:none;border-radius:1px;box-shadow:0 0 8px currentColor;background:currentColor}
+
+/* ---------- headings ---------- */
+.hero h1,.download-hero h1,.page-head h1{filter:drop-shadow(0 0 26px color-mix(in srgb,var(--c1) 40%,transparent))}
+.page h1{background-image:linear-gradient(100deg,var(--c1),var(--c2),#ffd0a0,var(--c2),var(--c1));background-size:250% 100%;animation:coolFlow 7s linear infinite}
+.download-hero h1,.page-head h1{background-image:linear-gradient(100deg,var(--text) 38%,var(--c1) 46%,var(--c2) 54%,var(--text) 62%);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:coolSweep 6s ease-in-out infinite}
+.page-head h1 .grad,.download-hero h1 .grad{background-image:var(--g)}
+@keyframes coolSweep{from{background-position:100% 0}to{background-position:0 0}}
+section h2::after,.page h2::after{content:"";display:block;width:0;height:4px;margin:10px auto 0;border-radius:4px;background:linear-gradient(90deg,var(--c1),var(--c2));box-shadow:0 0 14px var(--c1);transition:width .8s cubic-bezier(.2,.8,.2,1)}
+.page h2::after,.doc h2::after,.sh h2::after{margin-left:0}
+h2.cool-seen::after{width:74px}
+.big h2::after{background:#fff;box-shadow:0 0 14px #fff}
+
+/* ---------- finishing touches ---------- */
+html{scrollbar-color:var(--c1) transparent}
+.stats b,.stat b{text-shadow:0 0 22px color-mix(in srgb,var(--c1) 45%,transparent)}
+.stats b{text-shadow:none;filter:drop-shadow(0 0 12px color-mix(in srgb,var(--c1) 55%,transparent))}
+.cta .cta,.download-cta .cta,.big{animation:coolBreathe 5s ease-in-out infinite}
+@keyframes coolBreathe{50%{box-shadow:0 30px 90px -24px var(--c1)}}
+
+/* light theme and small screens: calmer */
+:root[data-theme="light"] .cool-floor{opacity:.2}
+:root[data-theme="light"] .cool-cube{opacity:.4}
+:root[data-theme="light"] .hero h1,:root[data-theme="light"] .download-hero h1,:root[data-theme="light"] .page-head h1{filter:none}
+@media(max-width:900px){.cool-cube{opacity:.25}.cool-floor{height:24vh}}
+@media(prefers-reduced-motion:reduce){.cool-cube>i,.cool-floor::before{animation:none!important}.cool-light{display:none}.download-hero h1,.page-head h1{background:none;color:inherit}}
+
+/* phones: keep the menu button on screen */
+@media(max-width:430px){
+  header .wrap{gap:8px;padding:0 12px}
+  header .site-nav{gap:8px}
+  header .priv-link{font-size:11px;line-height:1.2;padding:4px 7px;white-space:normal;text-align:center;width:min-content;border-radius:10px}
+  header .logo{font-size:15px;gap:6px}
+  header .logo::before{width:26px;height:26px;font-size:14px}
+  header .logo b{margin-right:-2px}
+}
