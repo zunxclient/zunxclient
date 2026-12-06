@@ -357,6 +357,19 @@ footer .logo{color:var(--ink)}
     <p>Colors you can set: <code>--bg</code> <code>--side</code> <code>--panel</code> <code>--raise</code> <code>--line</code> <code>--text</code> <code>--mute</code> <code>--a</code> <code>--b</code> <code>--grad</code> <code>--code</code>.</p>
     <p>Use <code>#hex</code>, <code>rgb()</code> or <code>rgba()</code>. <code>--grad</code> must be a <code>linear-gradient()</code> with 2 to 4 colors, up to 120 characters. Other values are ignored. Themes show in dark mode only.</p>
   </details>
+  <details><summary><code>font</code>: change the font</summary>
+    <p>Changes the font of the Zunx launcher. It changes the font only, not colors or decorations. List one or more font names in <code>family</code>. Put your first choice first and a safer one after it.</p>
+<pre data-file="font"><code>{
+  "id": "coder-font",
+  "api": 1,
+  "name": "Coder Font",
+  "version": "1.0.0",
+  "desc": "Changes the font of Zunx to Cascadia Mono.",
+  "perms": ["font"],
+  "font": { "family": ["Cascadia Mono", "Consolas"] }
+}</code></pre>
+    <p>Use fonts that come with Windows, because a font a player doesn't have installed can't be shown. No code is needed: <code>main.wasm</code> can be the empty file from step 3.</p>
+  </details>
   <details><summary><code>instance-source</code>: add an "Extra instance" button</summary>
     <p>Add up to 6 entries in <code>sources</code>. Mods and modpacks come from Modrinth.</p>
 <pre data-file="source"><code>{
@@ -398,9 +411,12 @@ footer .logo{color:var(--ink)}
   <details><summary><code>fps-overlay</code>: show an FPS counter</summary>
     <p>Zunx installs Sodium Extra into Fabric and NeoForge instances and switches its FPS counter. Your code calls <code>fps_overlay(1)</code> in <code>on_ready</code> and <code>fps_overlay(0)</code> in <code>on_disable</code>.</p>
   </details>
+  <details><summary><code>world-backup</code>: back up worlds</summary>
+    <p>Copies worlds that changed before the player starts the game and keeps the newest 3 per world in <code>.minecraft/zunx-backups</code>. To restore one, the player copies it into <code>saves</code>. Only <code>"perms": ["world-backup"]</code> is needed, with no extra settings.</p>
+  </details>
 
   <h3>3. Make main.wasm</h3>
-  <p><b>No code needed?</b> For a theme or instance source, an empty WebAssembly file is enough. Run this in PowerShell inside your add-on folder:</p>
+  <p><b>No code needed?</b> For a theme, font, instance source or world backup, an empty WebAssembly file is enough. Run this in PowerShell inside your add-on folder:</p>
 <pre><code>[IO.File]::WriteAllBytes("$PWD\main.wasm", [byte[]](0,97,115,109,1,0,0,0))</code></pre>
   <p><b>Want code?</b> Install <a href="https://rustup.rs" target="_blank" rel="noopener">Rust</a> and save this as <code>lib.rs</code>:</p>
 <pre data-file="rust"><code>#![no_std]

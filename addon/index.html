@@ -114,7 +114,11 @@ input:focus{border-color:var(--red)}
 .chip[aria-pressed="true"]{color:#fff;border-color:transparent;background:linear-gradient(135deg,var(--red),var(--red2));box-shadow:0 8px 20px -8px var(--glow)}
 
 /* cards */
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.grid .card{padding:16px}.grid .card h3{font-size:17px}.grid .card p{font-size:13px}.grid .card p{display:-webkit-box;-webkit-line-clamp:3;line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;flex:none;min-height:calc(3*1.5em)}.grid .card .meta{margin-top:auto}
+@media (max-width:1100px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:720px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:440px){.grid{grid-template-columns:1fr}}
 .card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:8px;overflow:hidden;backdrop-filter:blur(10px);
   transition:transform .3s,border-color .3s,box-shadow .3s;box-shadow:var(--shadow)}
 .card::before{content:"";position:absolute;inset:0;background:radial-gradient(380px circle at var(--mx,50%) var(--my,0%),var(--glow),transparent 45%);opacity:0;transition:opacity .3s;pointer-events:none}
@@ -358,7 +362,7 @@ footer .logo{color:var(--ink)}
 
 
 <script>
-var CAT=["Extra features","Game looks","Fonts","More tools"],COLORS={"Extra features":"#e11d3a","Game looks":"#ec4899","Fonts":"#a855f7","More tools":"#f2572d"},ADDONS=[],st={cat:"All",q:""};
+var CAT=["Extra features","Game looks","More tools"],COLORS={"Extra features":"#e11d3a","Game looks":"#ec4899","More tools":"#f2572d"},ADDONS=[],st={cat:"All",q:""};
 var grid=document.getElementById("grid"),chips=document.getElementById("chips");
 var AD="https://ardance.org/4/4dab4e25b6439994189eed3a5bdda81f";
 
@@ -385,7 +389,7 @@ function draw(){var q=st.q.toLowerCase(),n=0;grid.innerHTML="";
   var c=document.createElement("article");c.className="card";c.innerHTML='<div class="badge"></div><h3></h3><p></p><div class="meta"><span class="tag"></span><span></span></div>';
   var bd=c.querySelector(".badge");bd.style.background=COLORS[a.cat]||"#e11d3a";
   if(a.icon){var im=document.createElement("img");im.src=a.icon;im.alt="";im.style.cssText="width:100%;height:100%;border-radius:16px;display:block";bd.style.background="none";bd.appendChild(im)}else bd.textContent=(a.name||"?").charAt(0);
-  c.querySelector("h3").textContent=a.name;c.querySelector("p").textContent=a.desc||"";c.querySelector(".tag").textContent=a.cat||"";c.querySelectorAll(".meta span")[1].textContent=a.ver?"v"+a.ver:"";
+  c.querySelector("h3").textContent=a.name;c.querySelector("p").textContent=a.desc||"";c.querySelector("p").title=a.desc||"";c.querySelector(".tag").textContent=a.cat||"";c.querySelectorAll(".meta span")[1].textContent=a.ver?"v"+a.ver:"";
   var b=document.createElement("button");b.className="btn pri";b.type="button";b.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>Download';b.onclick=function(){download(a)};c.appendChild(b);
   c.addEventListener("pointermove",function(e){var r=c.getBoundingClientRect();c.style.setProperty("--mx",(e.clientX-r.left)+"px");c.style.setProperty("--my",(e.clientY-r.top)+"px")});
   grid.appendChild(c)});
