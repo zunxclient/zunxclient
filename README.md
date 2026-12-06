@@ -15,4 +15,4 @@ For a custom domain, add a `CNAME` file and update the `og:url` / `og:image` lin
 - The only ads left are the sponsored link that opens in a new tab when someone presses Download for the launcher (`download.html`) or for an add-on (`addon/index.html`). The link is the `SMARTLINK` / `AD` constant in those pages.
 
 ## Add-ons store
-The add-ons store is the `addon/` folder: `https://<user>.github.io/<repo>/addon/` (live: https://zunxclient.github.io/zunxclient/addon/). See `addon/README.md`. The launcher's Add-ons page links to it.
+The add-ons store is the `addon/` folder: `https://<user>.github.io/<repo>/addon/` (live: https://zunxclient.github.io/addon/). See `addon/README.md`. The launcher's Add-ons page links to it.
