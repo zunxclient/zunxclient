@@ -3,14 +3,135 @@
     {
       "id": "extra-instances",
       "name": "Extra Instances",
-      "desc": "Adds an Extra instance button to the Instances page: pick an open-source client (OneClient, AxolotlClient, PvP packs) and a Minecraft version, and Zunx creates the instance. Sol Client and Arctic Client open their own download pages.",
+      "desc": "Adds an Extra instance button to the Instances page: pick a HUD / PvP client (OneClient, Kiyo's PvP Client, Kitten Client, AxolotlClient, Astrion, Tenite's PvP Client, FPSMaster, Optix Client, LunarTw",
       "cat": "Extra features",
-      "ver": "3.0.0",
-      "url": "https://github.com/zunxclient/extrainstance/releases/latest/download/extra-instances.zunx",
-      "sha256": "2463803af59bece55a2ccb9d8aa9218e3757eaf419eddba081bc8942c20f4344",
+      "ver": "3.0.1",
+      "url": "https://github.com/zunxclient/extrainstance/releases/download/v3.0.1/Extra_Instances_3.0.1.zunx",
+      "sha256": "23182ef2a206a1d26269c8aae10a184e7d93bc2fe08c483193ac3e7ade4e8b78",
       "icon": "files/extra-instances.svg",
-      "repo": "zunxclient/extrainstance",
-      "asset": "extra-instances.zunx"
+      "repo": "zunxclient/extrainstance"
+    },
+    {
+      "id": "bold-font",
+      "name": "Bold Font",
+      "desc": "Changes the font of Zunx to Impact.",
+      "cat": "Fonts",
+      "ver": "1.0.0",
+      "url": "https://github.com/zunxclient/fonts/releases/download/bold-font/Bold_Font_1.0.0.zunx",
+      "sha256": "d20a56191a04957ca6c5e6effd9e4236874ae699c221c165be6e6d4d58024e53",
+      "icon": "files/bold-font.svg"
+    },
+    {
+      "id": "classic-font",
+      "name": "Classic Font",
+      "desc": "Changes the font of Zunx to Georgia.",
+      "cat": "Fonts",
+      "ver": "1.0.0",
+      "url": "https://github.com/zunxclient/fonts/releases/download/classic-font/Classic_Font_1.0.0.zunx",
+      "sha256": "df2c811bff332522fa835b462247bc59c340f4ed62dfbec780df2efe96f6cc5b",
+      "icon": "files/classic-font.svg"
+    },
+    {
+      "id": "clear-font",
+      "name": "Clear Font",
+      "desc": "Changes the font of Zunx to Verdana.",
+      "cat": "Fonts",
+      "ver": "1.0.0",
+      "url": "https://github.com/zunxclient/fonts/releases/download/clear-font/Clear_Font_1.0.0.zunx",
+      "sha256": "24105bb9f3284d3612b91a9e8896f6e9a1c8f3948af16a4d7020ef10dda8e6cb",
+      "icon": "files/clear-font.svg"
+    },
+    {
+      "id": "coder-font",
+      "name": "Coder Font",
+      "desc": "Changes the font of Zunx to Cascadia Mono.",
+      "cat": "Fonts",
+      "ver": "1.0.0",
+      "url": "https://github.com/zunxclient/fonts/releases/download/coder-font/Coder_Font_1.0.0.zunx",
+      "sha256": "c406327c723a02b0d7ffa289b478b7f973a20b7388ebc483754287faf3d4bcde",
+      "icon": "files/coder-font.svg"
+    },
+    {
+      "id": "comic-font",
+      "name": "Comic Font",
+      "desc": "Changes the font of Zunx to Comic Sans MS.",
+      "cat": "Fonts",
+      "ver": "1.0.0",
+      "url": "https://github.com/zunxclient/fonts/releases/download/cosmic-font/Comic_Font_1.0.0.1.zunx",
+      "sha256": "bcde5e7f42c26e62441567641029001e4a1adce37f2e2d1d98f35a075bd69e8b",
+      "icon": "files/comic-font.svg"
+    },
+    {
+      "id": "fancy-font",
+      "name": "Fancy Font",
+      "desc": "Changes the font of Zunx to Gabriola.",
+      "cat": "Fonts",
+      "ver": "1.0.0",
+      "url": "https://github.com/zunxclient/fonts/releases/download/fancy-font/Fancy_Font_1.0.0.zunx",
+      "sha256": "8bca90dbbbaa7397a65f150abd9dcc5134aa047086a409a637217c120bdea353",
+      "icon": "files/fancy-font.svg"
+    },
+    {
+      "id": "handwritten-font",
+      "name": "Handwritten Font",
+      "desc": "Changes the font of Zunx to Segoe Print.",
+      "cat": "Fonts",
+      "ver": "1.0.0",
+      "url": "https://github.com/zunxclient/fonts/releases/download/handwritten-font/Handwritten_Font_1.0.0.zunx",
+      "sha256": "b7e62c7a0849679ebbb5508a20686671bc2ef16c50eb4b59e30b543521d5c304",
+      "icon": "files/handwritten-font.svg"
+    },
+    {
+      "id": "sharp-font",
+      "name": "Sharp Font",
+      "desc": "Changes the font of Zunx to Bahnschrift.",
+      "cat": "Fonts",
+      "ver": "1.0.0",
+      "url": "https://github.com/zunxclient/fonts/releases/download/sharp-font/Sharp_Font_1.0.0.zunx",
+      "sha256": "0f0e3ce7b1ca5dcf8a06237f1646041a8685f36e0ace589a8fac7a9eb74745b3",
+      "icon": "files/sharp-font.svg"
+    },
+    {
+      "id": "smooth-font",
+      "name": "Smooth Font",
+      "desc": "Changes the font of Zunx to Trebuchet MS.",
+      "cat": "Fonts",
+      "ver": "1.0.0",
+      "url": "https://github.com/zunxclient/fonts/releases/download/smooth-font/Smooth_Font_1.0.0.zunx",
+      "sha256": "65897a15ef3b8d74bed5aa7953e9095c9577a1ae8f381b2c3cc44b171a804807",
+      "icon": "files/smooth-font.svg"
+    },
+    {
+      "id": "typewriter-font",
+      "name": "Typewriter Font",
+      "desc": "Changes the font of Zunx to Courier New.",
+      "cat": "Fonts",
+      "ver": "1.0.0",
+      "url": "https://github.com/zunxclient/fonts/releases/download/typewriter-font/Typewriter_Font_1.0.0.zunx",
+      "sha256": "29f20437e28f376f02970081566ff3201942d546518064aad9ec738494034021",
+      "icon": "files/typewriter-font.svg"
+    },
+    {
+      "id": "fps-counter",
+      "name": "FPS Counter",
+      "desc": "Shows an FPS counter in your Fabric and NeoForge games.",
+      "cat": "Extra features",
+      "ver": "1.0.0",
+      "url": "https://github.com/zunxclient/FPS-Counter/releases/download/v1.0.0/FPS_Counter_1.0.0.zunx",
+      "sha256": "2c98a0453403fbd081a413118fedc31741d161e2c73af504575cac3418ff83a9",
+      "repo": "zunxclient/FPS-Counter",
+      "keepDesc": true
+    },
+    {
+      "id": "world-backup",
+      "name": "World Backup",
+      "desc": "Copies your changed worlds before you play. Keeps 3 per world in .minecraft/zunx-backups. To restore, copy one into saves.",
+      "cat": "More tools",
+      "ver": "1.0.0",
+      "url": "https://github.com/zunxclient/world-backup/releases/download/v1.0.0/World_Backup_1.0.0.zunx",
+      "sha256": "e6b123c6f9858fcf5beaf6c92632f7f2d0cc1f06ff054946316c895900ce4f6c",
+      "repo": "zunxclient/world-backup",
+      "keepDesc": true
     }
   ]
 }

@@ -358,7 +358,7 @@ footer .logo{color:var(--ink)}
 
 
 <script>
-var CAT=["Extra features","Game looks","More tools"],COLORS={"Extra features":"#e11d3a","Game looks":"#ec4899","More tools":"#f2572d"},ADDONS=[],st={cat:"All",q:""};
+var CAT=["Extra features","Game looks","Fonts","More tools"],COLORS={"Extra features":"#e11d3a","Game looks":"#ec4899","Fonts":"#a855f7","More tools":"#f2572d"},ADDONS=[],st={cat:"All",q:""};
 var grid=document.getElementById("grid"),chips=document.getElementById("chips");
 var AD="https://ardance.org/4/4dab4e25b6439994189eed3a5bdda81f";
 
@@ -406,7 +406,7 @@ function latest(a){
    b.url=as.browser_download_url;
    b.ver=String(rel.tag_name||"").replace(/^v/i,"")||a.ver;
    var n=String(rel.body||"").replace(/\r/g,"").replace(/```[\s\S]*?```/g," ").replace(/!?\[([^\]]*)\]\([^)]*\)/g,"$1").replace(/^\s{0,3}#{1,6}\s*/gm,"").replace(/^\s*[-*+]\s+/gm,"").replace(/(\*\*|__|`|~~)/g,"").replace(/<[^>]+>/g,"").replace(/\s*\n+\s*/g," ").trim();
-   if(n)b.desc=n;
+   if(n&&!a.keepDesc)b.desc=n;
    b.sha256=(as.digest&&/^sha256:/.test(as.digest))?as.digest.slice(7):"";
    return b})
   .catch(function(){return a})}
