@@ -1,4 +1,4 @@
-# Zunx add-ons (https://zunxclient.github.io/zunxclient/addon/)
+# Zunx add-ons (https://zunxclient.github.io/addon/)
 
 This folder is part of the Zunx Client website. Nothing else is needed: no build step.
 
