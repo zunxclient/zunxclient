@@ -44,8 +44,8 @@ body::after{content:"";position:fixed;left:0;top:0;width:var(--scroll-progress,0
 header{position:sticky;top:0;z-index:50;background:var(--glass);-webkit-backdrop-filter:blur(16px) saturate(1.4);backdrop-filter:blur(16px) saturate(1.4);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
 .logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:20px;letter-spacing:-.3px;white-space:nowrap}
-.logo::before{content:"";width:32px;height:32px;border-radius:9px;background:url(logo.png) center/cover no-repeat;box-shadow:0 6px 18px var(--btn-shadow);transition:transform .35s cubic-bezier(.34,1.56,.64,1)}
-.logo:hover::before{transform:rotate(-10deg) scale(1.1)}
+.logo::before{content:"";width:32px;height:32px;border-radius:9px;background:url(logo.png) center/cover no-repeat;}
+
 .grad{background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
 .logo b{color:inherit}
 .logo b{margin-right:-6px}

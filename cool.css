@@ -40,7 +40,7 @@
 .cool-bit{position:fixed;z-index:200;width:7px;height:7px;margin:-3px 0 0 -3px;pointer-events:none;border-radius:1px;box-shadow:0 0 8px currentColor;background:currentColor}
 
 /* ---------- headings ---------- */
-.hero h1,.download-hero h1,.page-head h1{filter:drop-shadow(0 0 26px color-mix(in srgb,var(--c1) 40%,transparent))}
+
 .page h1{background-image:linear-gradient(100deg,var(--c1),var(--c2),#ffd0a0,var(--c2),var(--c1));background-size:250% 100%;animation:coolFlow 7s linear infinite}
 .download-hero h1,.page-head h1{background-image:linear-gradient(100deg,var(--text) 38%,var(--c1) 46%,var(--c2) 54%,var(--text) 62%);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:coolSweep 6s ease-in-out infinite}
 .page-head h1 .grad,.download-hero h1 .grad{background-image:var(--g)}
