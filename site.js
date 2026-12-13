@@ -8,10 +8,10 @@
   function current() { return saved() || (mq && mq.matches ? "light" : "dark"); }
   function apply(animate) {
     var t = current();
-    
+    if (animate) { root.classList.add("theme-anim"); setTimeout(function () { root.classList.remove("theme-anim"); }, 500); }
     root.setAttribute("data-theme", t);
     var m = document.querySelector('meta[name="theme-color"]');
-    if (m) m.setAttribute("content", t === "light" ? "#fff6f6" : "#150408");
+    if (m) m.setAttribute("content", t === "light" ? "#f6f6f7" : "#0c0c0e");
     var b = document.querySelector(".theme-toggle");
     if (b) { b.setAttribute("aria-checked", String(t === "light")); b.title = t === "light" ? "Light mode - switch to dark" : "Dark mode - switch to light"; b.setAttribute("aria-label", b.title); }
   }
@@ -130,4 +130,16 @@ document.addEventListener("DOMContentLoaded", function () {
     });
     a.insertAdjacentElement("afterend", b);
   });
+});
+
+/* Email links: mailto: does nothing on computers with no mail app set up, so open a Gmail compose window instead.
+   (The address is also shown with a Copy button, and middle/right click still uses the plain mailto link.) */
+document.addEventListener("click", function (e) {
+  var a = e.target.closest && e.target.closest('a[href^="mailto:"]');
+  if (!a || e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey) return;
+  var to = a.getAttribute("href").replace(/^mailto:/i, "").split("?")[0];
+  if (!to) return;
+  e.preventDefault();
+  var w = window.open("https://mail.google.com/mail/?view=cm&fs=1&to=" + encodeURIComponent(to), "_blank", "noopener");
+  if (!w) location.href = a.getAttribute("href");
 });
