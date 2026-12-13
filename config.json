@@ -1,0 +1,7 @@
+{
+  "name": "Zunx Client",
+  "tagline": "A free Minecraft launcher for every version, from 1.8 to the newest. Add mods, shaders and skins in a few clicks.",
+  "contact": "zunvexaa@gmail.com",
+  "port": 8080,
+  "githubRepo": "zunxclient/zunx"
+}
