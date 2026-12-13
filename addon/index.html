@@ -364,7 +364,7 @@ footer .logo{color:var(--ink)}
 
 
 <script>
-var CAT=["Extra features","Game looks","More tools"],COLORS={"Extra features":"#e11d3a","Game looks":"#ec4899","More tools":"#f2572d"},ADDONS=[],st={cat:"All",q:""};
+var CAT=["Extra features","Game looks","More tools"],COLORS={"Extra features":"#2563eb","Game looks":"#2563eb","More tools":"#2563eb"},ADDONS=[],st={cat:"All",q:""};
 var grid=document.getElementById("grid"),chips=document.getElementById("chips");
 var AD="https://ardance.org/4/4dab4e25b6439994189eed3a5bdda81f";
 
@@ -389,7 +389,7 @@ function download(a){
 function draw(){var q=st.q.toLowerCase(),n=0;grid.innerHTML="";
  ADDONS.forEach(function(a){if(st.cat!=="All"&&a.cat!==st.cat)return;if(q&&((a.name||"")+" "+(a.desc||"")).toLowerCase().indexOf(q)<0)return;n++;
   var c=document.createElement("article");c.className="card";c.innerHTML='<div class="badge"></div><h3></h3><p></p><div class="meta"><span class="tag"></span><span></span></div>';
-  var bd=c.querySelector(".badge");bd.style.background=COLORS[a.cat]||"#e11d3a";
+  var bd=c.querySelector(".badge");bd.style.background=COLORS[a.cat]||"#2563eb";
   if(a.icon){var im=document.createElement("img");im.src=a.icon;im.alt="";im.style.cssText="width:100%;height:100%;border-radius:16px;display:block";bd.style.background="none";bd.appendChild(im)}else bd.textContent=(a.name||"?").charAt(0);
   c.querySelector("h3").textContent=a.name;c.querySelector("p").textContent=a.desc||"";c.querySelector("p").title=a.desc||"";c.querySelector(".tag").textContent=a.cat||"";c.querySelectorAll(".meta span")[1].textContent=a.ver?"v"+a.ver:"";
   var b=document.createElement("button");b.className="btn pri";b.type="button";b.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>Download';b.onclick=function(){download(a)};c.appendChild(b);

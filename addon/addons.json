@@ -119,6 +119,7 @@
       "ver": "1.0.0",
       "url": "https://github.com/zunxclient/FPS-Counter/releases/download/v1.0.0/FPS_Counter_1.0.0.zunx",
       "sha256": "2c98a0453403fbd081a413118fedc31741d161e2c73af504575cac3418ff83a9",
+      "icon": "files/fps-counter.svg",
       "repo": "zunxclient/FPS-Counter",
       "keepDesc": true
     },
@@ -130,6 +131,7 @@
       "ver": "1.0.0",
       "url": "https://github.com/zunxclient/world-backup/releases/download/v1.0.0/World_Backup_1.0.0.zunx",
       "sha256": "e6b123c6f9858fcf5beaf6c92632f7f2d0cc1f06ff054946316c895900ce4f6c",
+      "icon": "files/world-backup.svg",
       "repo": "zunxclient/world-backup",
       "keepDesc": true
     }

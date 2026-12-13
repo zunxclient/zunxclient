@@ -1,1 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#e11d3a"/><text x="32" y="43" text-anchor="middle" font-size="30" fill="#fff" font-family="'Verdana',serif">Aa</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Clear Font">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" fill="url(#bg)"/>
+  <path fill="#fff" d="M47.18 46.59 38.7 69.61H55.7ZM43.65 40.43H50.74L68.37 86.67H61.86L57.65 74.81H36.81L32.6 86.67H26ZM90.63 69.23Q83.73 69.23 81.06 70.81Q78.4 72.39 78.4 76.2Q78.4 79.24 80.4 81.02Q82.4 82.8 85.83 82.8Q90.57 82.8 93.44 79.44Q96.3 76.08 96.3 70.5V69.23ZM102 66.88V86.67H96.3V81.41Q94.35 84.56 91.44 86.07Q88.53 87.57 84.32 87.57Q78.99 87.57 75.85 84.58Q72.7 81.59 72.7 76.57Q72.7 70.72 76.62 67.75Q80.54 64.77 88.31 64.77H96.3V64.22Q96.3 60.28 93.72 58.13Q91.13 55.98 86.45 55.98Q83.48 55.98 80.66 56.69Q77.84 57.4 75.24 58.83V53.56Q78.37 52.36 81.31 51.75Q84.25 51.15 87.04 51.15Q94.57 51.15 98.28 55.05Q102 58.95 102 66.88Z"/>
+</svg>

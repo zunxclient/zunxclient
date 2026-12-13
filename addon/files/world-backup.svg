@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="World Backup">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" fill="url(#bg)"/>
+  <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24.5 49.6 A42 42 0 0 1 100.4 43.0" stroke-width="7"/>
+    <path d="M103.5 78.4 A42 42 0 0 1 27.6 85.0" stroke-width="7"/>
+    <circle cx="64" cy="64" r="22" stroke-width="5" fill="rgba(255,255,255,.16)"/>
+    <ellipse cx="64" cy="64" rx="9" ry="22" stroke-width="5"/>
+    <path d="M42 64 H86" stroke-width="5"/>
+  </g>
+  <path d="M106.4 53.5 L91.8 47.9 L108.9 38.0 Z M21.6 74.5 L36.2 80.0 L19.1 90.0 Z" fill="#fff" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+</svg>
