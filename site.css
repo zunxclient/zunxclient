@@ -291,3 +291,5 @@ header .site-nav{margin-left:auto}
 .plat .btn{margin-top:auto}
 .platforms .empty{grid-column:1/-1}
 @media(max-width:700px){.platforms{grid-template-columns:1fr}.plat .note{min-height:0}}
+/* version ticker keeps moving even when the OS asks for reduced motion */
+@media(prefers-reduced-motion:reduce){.ticker-track{animation:marquee 38s linear infinite!important}.ticker:hover .ticker-track{animation-play-state:paused!important}}
